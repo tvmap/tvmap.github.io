@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local env
+.env
+pipeline/.env
+*.local
+
+# Pipeline local TMDB cache (large raw responses)
+pipeline/cache/
+
+# Build outputs
+web/dist/
+web/.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

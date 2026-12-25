@@ -1,0 +1,3 @@
+{
+  "_comment": "Optional manual cluster label overrides keyed by flagship TMDB show ID (as string) or cluster index. Example: { \"1396\": \"Prestige Crime & Cartel Dramas\" }"
+}

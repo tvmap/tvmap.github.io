@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-25T19:54:10.862754+00:00",
+  "source": "tmdb",
+  "nodeCount": 7548,
+  "edgeCount": 52922,
+  "clusterCount": 19,
+  "yearBounds": [
+    1949,
+    2026
+  ],
+  "atlas": {
+    "count": 30,
+    "tileW": 92,
+    "tileH": 138,
+    "cols": 16,
+    "rows": 16
+  }
+}
