@@ -432,7 +432,10 @@ function drawShowNode(
   const dotAlpha = alpha * (1 - posterBlend * 0.88);
   if (dotAlpha <= 0.01) return;
 
-  const r = node.r * (isPrimary ? 1.28 : 1.0);
+  const minScreenR = clamp(1.25 + (node.r - 4) * 0.14, 1.25, 2.5);
+  const baseR = Math.max(node.r, minScreenR / scale);
+  const r = baseR * (isPrimary ? 1.28 : 1.0);
+  const screenR = r * scale;
 
   if (isPrimary || (alpha > 0.7 && node.r >= 11.0)) {
     const haloR = r * (isPrimary ? 2.4 : 1.75);
@@ -454,7 +457,7 @@ function drawShowNode(
     ctx.lineWidth = (isPrimary ? 2.6 : 1.4) / Math.pow(scale, 0.6);
     ctx.strokeStyle = isPrimary ? '#ffffff' : hexToRgba('#f8fafc', 0.85);
     ctx.stroke();
-  } else if (alpha > 0.5) {
+  } else if (alpha > 0.5 && screenR >= 3.2) {
     ctx.lineWidth = 0.8 / Math.pow(scale, 0.5);
     ctx.strokeStyle = 'rgba(9, 11, 16, 0.65)';
     ctx.stroke();
